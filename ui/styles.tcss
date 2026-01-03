@@ -1,0 +1,30 @@
+Screen {
+    background: #0a0a0f;
+}
+
+Header {
+    background: #1a0a2e;
+    text-style: bold;
+}
+
+Footer {
+    background: #1a0a2e;
+}
+
+Container {
+    padding: 1 2;
+}
+
+PurpleOrb {
+    height: 20%;
+}
+
+ChatWidget {
+    height: 1fr;
+}
+
+CommandInput {
+    margin-top: 1;
+    padding: 1;
+    border: thick #9D4EDD;
+}
